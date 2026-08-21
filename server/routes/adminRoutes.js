@@ -1,0 +1,1 @@
+import{Router}from'express';import{stats}from'../controllers/adminController.js';import{protect,admin}from'../middleware/auth.js';let r=Router();r.get('/statistics',protect,admin,stats);export default r;

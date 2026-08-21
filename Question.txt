@@ -1,0 +1,12 @@
+Domain: Campus Event & Workshop Managament 
+Develop a campus event and workshop Managament system that enables student to discover and register for techinal and academic events conducted on campus . admins should be able to create and manage events , monitor registration and update the event lifescycle . develop the app using react javascript node express and mongodb 
+the applciation should allow users to view events , searcha and fliter events register for available events manage their registration and track event status 
+A) react frontend 
+responsive react event listing 
+each card should display event anme event type reasource person event data venue maximum participats available seats registration status 
+provide appropriate  details like view deatilas register edit delete actions based o the users role 
+create edit event form 
+create a ract from containing event name event type resource person event date venue maximum participats event description 
+implement controlled form components and appropriate from handelling 
+rounting responsibve ui 
+implement react rounter for / events, / events/:id , / create-event , /edit-event , / edit-evenet/:id , / my registrations 
